@@ -1,0 +1,6 @@
+{
+  "name": "Deadline Hero AI",
+  "description": "An AI-powered productivity companion that acts as your future self to help you complete goals before deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
